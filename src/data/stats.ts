@@ -17,10 +17,10 @@ export interface StatRow {
   mark?: StatMark
 }
 
-// Five numbers about people and community, in Mike's voice. 8,000+ and the
-// Kodda dates (Aug 2020 to Jan 2026) come from the CV (v3.2); the FIRST,
-// VantTec and Women in Technology mentoring is listed there too; 30+ is
-// Mike's own account; the four products are read from git.
+// Three numbers, each one a strength (Mike, 2026-12-02): people used what
+// he built (8,000+, CV v3.2), he led people (30+, Mike's own account), and
+// he launched a new product inside a running company (+Studio past 400 in
+// its first months, from the portfolio repo's Kodda entry).
 export const stats: StatRow[] = [
   {
     id: 'kodda-users',
@@ -54,37 +54,21 @@ export const stats: StatRow[] = [
     },
   },
   {
-    id: 'kodda-years',
-    value: 5,
-    source: '2020 – 2026',
-    label: { en: 'Years building Kodda', es: 'Años construyendo Kodda' },
+    id: 'studio-users',
+    value: 400,
+    suffix: '+',
+    source: 'Kodda +Studio',
+    label: {
+      en: "People in +Studio's first months",
+      es: 'Personas en los primeros meses de +Studio',
+    },
     body: {
-      en: 'From the first version to Y Combinator, from CTO to CEO. Long enough to be wrong, change course, and keep going.',
-      es: 'De la primera versión a Y Combinator, de CTO a CEO. Lo suficiente para equivocarme, cambiar de rumbo y seguir.',
+      en: "A new product launched inside a company that was already running: digital programs joined with classes at Monterrey's top fitness studios, from reservations to class credits and waitlists.",
+      es: 'Un producto nuevo lanzado dentro de una empresa que ya estaba en marcha: programas digitales unidos a clases en los mejores estudios de fitness de Monterrey, de las reservas a los créditos y las listas de espera.',
     },
     mark: {
       src: '/art/marks/kodda-wordmark-cream.svg',
       alt: { en: 'Kodda wordmark', es: 'Logotipo de Kodda' },
-    },
-  },
-  {
-    id: 'communities',
-    value: 3,
-    source: 'FIRST · VantTec · WIT',
-    label: { en: 'Communities I mentored in', es: 'Comunidades donde fui mentor' },
-    body: {
-      en: 'FIRST Robotics team 5133, regional champions in 2020; the VantTec RoboBoat team; Women in Technology. Giving back is where I keep learning.',
-      es: 'El equipo 5133 de FIRST Robotics, campeón regional en 2020; el equipo RoboBoat de VantTec; Women in Technology. Devolver es donde sigo aprendiendo.',
-    },
-  },
-  {
-    id: 'shipped-2026',
-    value: 4,
-    source: '2026',
-    label: { en: 'Products shipped this year', es: 'Productos publicados este año' },
-    body: {
-      en: 'AIMeter, Vitrina, Mediterra and hazlofacil.co, built on my own with coding agents, each one for someone specific who needed it.',
-      es: 'AIMeter, Vitrina, Mediterra y hazlofacil.co, construidos por mi cuenta con agentes de código, cada uno para alguien concreto que lo necesitaba.',
     },
   },
 ]

@@ -3,8 +3,11 @@ import { extendTailwindMerge } from 'tailwind-merge'
 
 const twMerge = extendTailwindMerge({
   extend: {
+    theme: {
+      spacing: ['inset', 'inset-sm', 'section', 'section-tight', 'heading'],
+    },
     classGroups: {
-      'font-size': ['text-hero', 'text-section', 'text-statement', 'text-numeral'],
+      'font-size': ['text-hero', 'text-section', 'text-statement', 'text-numeral', 'text-subhead'],
     },
   },
 })

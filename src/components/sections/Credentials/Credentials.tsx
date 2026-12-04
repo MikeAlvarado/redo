@@ -12,7 +12,7 @@ export function Credentials() {
     <section
       data-section="credentials"
       aria-label={t.credentials.regionLabel}
-      className="px-inset-sm nav:px-inset py-12"
+      className="px-inset-sm nav:px-inset py-section-tight"
     >
       {/* Inline-block items in a centred run of text, so the list wraps
           between items like words; each item carries its own trailing

@@ -12,7 +12,8 @@ export const en = {
     about: 'About',
     work: 'Work',
     reviews: 'Reviews',
-    cta: 'Get in touch',
+    cta: "Let's grab a coffee",
+    ctaSubject: 'Coffee?',
     openMenu: 'Open menu',
     closeMenu: 'Close menu',
     langLabel: 'Language',
@@ -33,17 +34,16 @@ export const en = {
     trackLabel: 'Organizations I have worked with',
   },
   journey: {
-    heading: 'What I\n*build* with',
+    heading: 'What I build with',
   },
   services: {
-    heading: 'What *drives* me',
+    heading: 'What drives me',
     sub: 'Founder, leader, engineer, learner. In my own words.',
     listLabel: 'What drives me',
     toggleDetails: 'Toggle details for',
-    cta: "Let's talk",
   },
   showcase: {
-    heading: '*Featured* work',
+    heading: 'Featured work',
     sub: 'Products, libraries and experiments I have shipped end to end',
     prev: 'Previous project',
     next: 'Next project',
@@ -66,7 +66,7 @@ export const en = {
     gridLabel: 'Organizations I have built with and for',
   },
   testimonials: {
-    heading: 'Hear *from* my clients',
+    heading: 'Hear from my clients',
     sub: 'Words from the people I have built with',
     prev: 'Previous testimonial',
     next: 'Next testimonial',
@@ -75,7 +75,7 @@ export const en = {
     regionLabel: 'Testimonials',
   },
   stats: {
-    heading: 'Numbers, and what\'s *behind* them',
+    heading: 'Numbers, and what\'s behind them',
     regionLabel: 'Numbers that back it up',
     sourceLabel: 'Where this number comes from',
   },
@@ -83,14 +83,13 @@ export const en = {
     regionLabel: 'Credentials and education',
   },
   founders: {
-    heading: 'Get in touch *with me*',
+    heading: 'Get in touch with me',
     sub: "I'm always up for a good coffee chat",
     regionLabel: 'Contact card',
   },
   closing: {
     eyebrow: 'Building something, hiring a founder-level engineer, or just curious? Write to me.',
     heading: "Let's *build* something",
-    cta: 'Get in touch',
     rights: 'All rights reserved.',
     emailLabel: 'Email me',
     reachLabel: 'Ways to reach me',
@@ -110,7 +109,6 @@ export const en = {
     foundedLabel: 'Founded',
     foundedValue: '2020',
     companyLabel: 'On Y Combinator',
-    cta: 'Get in touch',
     madeIn: 'Built with care in Monterrey, MX.',
   },
 } satisfies Dictionary

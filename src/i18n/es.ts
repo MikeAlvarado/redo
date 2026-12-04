@@ -12,7 +12,8 @@ export const es = {
     about: 'Sobre mí',
     work: 'Trabajo',
     reviews: 'Reseñas',
-    cta: 'Ponerse en contacto',
+    cta: 'Tomemos un café',
+    ctaSubject: '¿Un café?',
     openMenu: 'Abrir menú',
     closeMenu: 'Cerrar menú',
     langLabel: 'Idioma',
@@ -33,17 +34,16 @@ export const es = {
     trackLabel: 'Organizaciones con las que he trabajado',
   },
   journey: {
-    heading: 'Con qué\n*construyo*',
+    heading: 'Con qué construyo',
   },
   services: {
-    heading: 'Lo que me *mueve*',
+    heading: 'Lo que me mueve',
     sub: 'Fundador, líder, ingeniero, aprendiz. En mis palabras.',
     listLabel: 'Lo que me mueve',
     toggleDetails: 'Mostrar detalles de',
-    cta: 'Hablemos',
   },
   showcase: {
-    heading: 'Proyectos *destacados*',
+    heading: 'Proyectos destacados',
     sub: 'Productos, librerías y experimentos que he entregado de principio a fin',
     prev: 'Proyecto anterior',
     next: 'Proyecto siguiente',
@@ -66,7 +66,7 @@ export const es = {
     gridLabel: 'Organizaciones con las que y para las que he construido',
   },
   testimonials: {
-    heading: 'Lo que dicen *mis* clientes',
+    heading: 'Lo que dicen mis clientes',
     sub: 'Palabras de las personas con las que he construido',
     prev: 'Reseña anterior',
     next: 'Reseña siguiente',
@@ -75,7 +75,7 @@ export const es = {
     regionLabel: 'Reseñas',
   },
   stats: {
-    heading: 'Números, y lo que hay *detrás*',
+    heading: 'Números, y lo que hay detrás',
     regionLabel: 'Números que lo respaldan',
     sourceLabel: 'De dónde viene este número',
   },
@@ -83,14 +83,13 @@ export const es = {
     regionLabel: 'Credenciales y formación',
   },
   founders: {
-    heading: 'Ponte en contacto *conmigo*',
+    heading: 'Ponte en contacto conmigo',
     sub: 'Siempre se me antoja un café y una buena plática',
     regionLabel: 'Tarjeta de contacto',
   },
   closing: {
     eyebrow: '¿Construyes algo, buscas un ingeniero de nivel fundador o solo tienes curiosidad? Escríbeme.',
     heading: '*Construyamos* algo',
-    cta: 'Ponerse en contacto',
     rights: 'Todos los derechos reservados.',
     emailLabel: 'Escríbeme',
     reachLabel: 'Formas de contactarme',
@@ -110,7 +109,6 @@ export const es = {
     foundedLabel: 'Fundada',
     foundedValue: '2020',
     companyLabel: 'En Y Combinator',
-    cta: 'Ponerse en contacto',
     madeIn: 'Hecho con cuidado en Monterrey, MX.',
   },
 } satisfies Dictionary

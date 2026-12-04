@@ -13,3 +13,8 @@ export const SECTION_IDS: readonly SectionId[] = ALL_SECTION_IDS.filter(
 export const NAV_OFFSET = -96
 
 export const CONTACT_EMAIL = 'miguel_l06@hotmail.com'
+
+// The one call to action on the site, in every place it appears (nav, menu,
+// hero, closing, /yc): an email with the subject already filled in.
+export const ctaHref = (subject: string) =>
+  `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`

@@ -2,6 +2,7 @@ import { clients } from '../../../data/clients'
 import { useLanguage } from '../../../hooks/useLanguage'
 import { useRevealOnScroll } from '../../../hooks/useRevealOnScroll'
 import { ClientWordmark } from '../../ui/ClientWordmark'
+import { Eyebrow } from '../../ui/Eyebrow'
 
 const COLUMNS = 6
 
@@ -15,11 +16,11 @@ export function ClientGrid() {
   })
 
   return (
-    <section data-section="grid" className="px-inset-sm nav:px-inset nav:py-32 py-24">
-      <div ref={headingRef} className="tab:max-w-md mx-auto mb-10 max-w-xs text-center">
-        <h2 className="text-cream/55 tab:text-base text-sm leading-relaxed">
+    <section data-section="grid" className="px-inset-sm nav:px-inset py-section">
+      <div ref={headingRef} className="tab:max-w-md mb-heading mx-auto max-w-xs text-center">
+        <Eyebrow as="h2" className="leading-relaxed">
           {t.clients.heading}
-        </h2>
+        </Eyebrow>
       </div>
       <ul
         ref={gridRef}

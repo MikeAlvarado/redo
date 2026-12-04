@@ -12,12 +12,11 @@ export function Founders() {
       id="founders"
       data-section="founders"
       aria-label={t.founders.regionLabel}
-      className="px-inset-sm nav:px-inset nav:py-32 overflow-x-clip py-24"
+      className="px-inset-sm nav:px-inset py-section overflow-x-clip"
     >
       <SectionHeading
         text={t.founders.heading}
         sub={t.founders.sub}
-        headingClassName="leading-[1.05]"
         className="pointer-events-none relative z-10 mb-4"
       />
       <div className="-mx-inset-sm nav:-mx-inset">

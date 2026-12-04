@@ -13,7 +13,7 @@ function StatNumeral({ stat }: { stat: StatRow }) {
     duration: 0.8,
   })
   return (
-    <span className="font-display text-numeral text-cream/85 leading-none tracking-tight italic">
+    <span className="font-display text-numeral text-cream/85 tracking-tight">
       {stat.prefix && <span aria-hidden>{stat.prefix}</span>}
       <span ref={numeralRef} />
       {stat.suffix && <span aria-hidden>{stat.suffix}</span>}
@@ -32,7 +32,7 @@ function StatSource({ stat }: { stat: StatRow }) {
           width={72}
           height={24}
           loading="lazy"
-          className="h-5 w-auto opacity-70"
+          className="tab:h-4 h-3.5 w-auto opacity-60"
         />
       )}
       <span className={stat.mark ? 'sr-only' : undefined}>{stat.source}</span>
@@ -55,7 +55,7 @@ function StatRowItem({ stat }: { stat: StatRow }) {
           <StatSource stat={stat} />
         </div>
         <div data-reveal className="flex max-w-md flex-col gap-3">
-          <h3 className="text-cream tab:text-xl text-base">{l(stat.label)}</h3>
+          <h3 className="text-subhead text-cream">{l(stat.label)}</h3>
           <p className="text-cream/55 tab:text-base text-sm leading-relaxed">
             {l(stat.body)}
           </p>
@@ -72,9 +72,9 @@ export function Stats() {
     <section
       data-section="stats"
       aria-label={t.stats.regionLabel}
-      className="px-inset-sm nav:px-inset nav:py-24 py-16"
+      className="px-inset-sm nav:px-inset py-section"
     >
-      <SectionHeading ref={headingRef} text={t.stats.heading} className="mb-8 max-w-4xl" />
+      <SectionHeading ref={headingRef} text={t.stats.heading} className="mb-heading max-w-4xl" />
       <ul className="mx-auto flex max-w-5xl flex-col">
         {stats.map((stat) => (
           <StatRowItem key={stat.id} stat={stat} />

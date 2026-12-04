@@ -14,6 +14,7 @@ export interface Dictionary {
     work: string
     reviews: string
     cta: string
+    ctaSubject: string
     openMenu: string
     closeMenu: string
     langLabel: string
@@ -40,7 +41,6 @@ export interface Dictionary {
     sub: string
     listLabel: string
     toggleDetails: string
-    cta: string
   }
   showcase: {
     heading: string
@@ -90,7 +90,6 @@ export interface Dictionary {
   closing: {
     eyebrow: string
     heading: string
-    cta: string
     rights: string
     emailLabel: string
     reachLabel: string
@@ -109,7 +108,6 @@ export interface Dictionary {
     foundedLabel: string
     foundedValue: string
     companyLabel: string
-    cta: string
     madeIn: string
   }
 }

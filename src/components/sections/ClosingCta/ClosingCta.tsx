@@ -3,7 +3,7 @@ import { reachLinks } from '../../../data/contact'
 import { useLanguage } from '../../../hooks/useLanguage'
 import { useParallax } from '../../../hooks/useParallax'
 import { useRevealOnScroll } from '../../../hooks/useRevealOnScroll'
-import { CONTACT_EMAIL } from '../../../lib/site'
+import { ctaHref } from '../../../lib/site'
 import { Footer } from '../../layout/Footer'
 import { GrainOverlay } from '../../ui/GrainOverlay'
 import { MixedHeading } from '../../ui/MixedHeading'
@@ -50,10 +50,10 @@ export function ClosingCta() {
           <MixedHeading
             data-reveal
             text={t.closing.heading}
-            className="text-hero text-blush-deep max-w-3xl leading-[1.02] [text-shadow:0_0_34px_rgba(255,212,212,0.3)]"
+            className="text-hero text-blush-deep max-w-3xl [text-shadow:0_0_34px_rgba(255,212,212,0.3)]"
           />
-          <Button data-reveal href={`mailto:${CONTACT_EMAIL}`} className="mt-4">
-            {t.closing.cta}
+          <Button data-reveal href={ctaHref(t.nav.ctaSubject)} className="mt-4">
+            {t.nav.cta}
           </Button>
           <ul
             data-reveal
