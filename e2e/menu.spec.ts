@@ -14,7 +14,7 @@ test('mobile menu opens from the pill, traps focus, closes on Escape, restores f
 
   const panel = page.locator('#mobile-menu')
   await expect(panel.getByRole('link', { name: 'About' })).toBeVisible()
-  await expect(panel.getByRole('link', { name: 'Get in touch' })).toBeVisible()
+  await expect(panel.getByRole('link', { name: "Let's grab a coffee" })).toBeVisible()
 
   for (let i = 0; i < 10; i += 1) {
     await page.keyboard.press('Tab')

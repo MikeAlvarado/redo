@@ -46,14 +46,14 @@ export function Showcase() {
   }
 
   return (
-    <section id="work" data-section="work" className="nav:py-32 overflow-x-clip py-24">
+    <section id="work" data-section="work" className="py-section overflow-x-clip">
       <SectionHeading
         ref={headingRef}
         headingWrapperRef={ghostRef}
         reveal="sub"
         text={t.showcase.heading}
         sub={t.showcase.sub}
-        className="mb-14 px-6"
+        className="mb-heading px-6"
       />
 
       <div
@@ -142,7 +142,7 @@ export function Showcase() {
               className="flex flex-col items-center gap-4"
             >
               <Eyebrow>{l(active.category)}</Eyebrow>
-              <h3 className="text-cream text-xl">{l(active.title)}</h3>
+              <h3 className="text-subhead text-cream">{l(active.title)}</h3>
               <div className="flex flex-wrap justify-center gap-2">
                 {active.categories.map((category) => (
                   <Pill key={category.en}>{l(category)}</Pill>

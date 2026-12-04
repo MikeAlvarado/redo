@@ -781,6 +781,54 @@ encoding with ffmpeg, so the PNG is the video's last frame. Known trade-off
 in iMessage: a tap on the video plays it full screen, and only the caption
 strip under it opens the site.
 
+### Hierarchy pass (2026-12-01, branch `hierarchy`)
+
+From a review against Sinton's "how to spot a vibe-coded website" list.
+Measured at 1440 x 900 before: seven elements between 64 and 80px (stat
+figures at 80 were bigger than the 74px h1, the statement 67, section
+titles 40 or 64, the client wall's h2 at 16). Mike asked for the type and
+CTA fixes, rhythm and technical; section order and images stay as they are.
+
+- **Type scale, five levels** (`globals.css`, line heights in the tokens):
+  hero 42/74 (h1 and the closing line only), section 34/48 (every h2),
+  statement 28/40, numeral 32/44, subhead 20/25 (every h3: service rows,
+  deck cards, project caption, stat labels), then Tailwind's lg/base/sm/xs.
+  Each is a rem clamp with a small vw term, so zoom and the reader's font
+  size still scale it. `text-wrap: balance` on h1-h3, `pretty` on copy.
+  The statement column narrowed to 52rem for the smaller size.
+- **Italic accent only in the closing line**: the `*` markers left the
+  section headings in both dictionaries; stat figures are upright.
+- **Client wall heading** is an `Eyebrow` rendered as h2 (a label, not a
+  16px title).
+- **One CTA**: "Let's grab a coffee" / "Tomemos un café" (`nav.cta`), a
+  mailto with the subject filled in (`ctaHref(t.nav.ctaSubject)` in
+  `lib/site.ts`) in nav, menu, hero, closing and /yc. `services.cta`,
+  `closing.cta` and `yc.cta` were removed, and so was the mid-page "Let's
+  talk" button under "What drives me".
+- **Rhythm tokens**: `py-section` (80 to 128px) on every section,
+  `py-section-tight` on the credentials strip, `mb-heading` between a
+  title and its content. `cn` knows them as spacing values.
+- **Head**: canonical link and a `ProfilePage` / `Person` JSON-LD block.
+- **Visual pass on the live deploy** (same day): "What I build with" lost
+  its forced line break (it split "What I / build with" on phones), the
+  section token's floor dropped from 96 to 80px (stats to logo wall left a
+  third of a phone screen empty), and stat source marks shrank to label
+  size (14px, 16px from `tab`) so the figure leads.
+- Mobile vitals (393 x 657, CPU x4, throttled network, median of 3):
+  LCP 1.5 s, CLS 0.016, TBT 155 ms, the same as production before.
+- **Content review (2026-12-02, Mike)**: the deck cards lost their product
+  `status` line (field deleted from `JourneyCard`); "As an engineer" lost the
+  Softtek OCR / Moneypool line and "As a lifelong learner" the PMI-PMP line,
+  each replaced by a plain sentence; the "Products shipped this year" stat
+  is gone. Every featured project was rewritten shorter in `portfolio`
+  (branch `content-review` there) and re-imported. Kodda is titled "Kodda"
+  (not "+Studio"), role Co-founder, years `2020 – 2025` (Mike, 2026-12-02; the CV says Jan 2026), and no longer
+  claims a 6-person team. `Project.year` is a string now so a span fits.
+- **Stats are three strengths** (Mike picked option A, 2026-12-02):
+  8,000+ people used Kodda, 30+ people he worked alongside, 400+ people in
+  +Studio's first months. "5 years building Kodda" and "3 communities" left
+  (numbers for their own sake; the communities live in the learner row).
+
 ### Deck back is a photograph (2026-10-31, main)
 
 The joined back of the three deck cards is now `public/art/deck-back.webp`

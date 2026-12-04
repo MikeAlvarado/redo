@@ -2,7 +2,7 @@ import { createElement, type HTMLAttributes } from 'react'
 import { cn } from '../../lib/cn'
 
 interface EyebrowProps extends HTMLAttributes<HTMLElement> {
-  as?: 'span' | 'p' | 'dt'
+  as?: 'span' | 'p' | 'dt' | 'h2'
 }
 
 // Small tracked uppercase label in cream/55: project category, stat source,

@@ -4,7 +4,7 @@ import { socialLinks } from '../../data/contact'
 import { useLanguage } from '../../hooks/useLanguage'
 import { useLanguageFade } from '../../hooks/useLanguageFade'
 import { useLenis } from '../../hooks/useLenis'
-import { CONTACT_EMAIL } from '../../lib/site'
+import { ctaHref } from '../../lib/site'
 import { LanguageToggle } from '../layout/LanguageToggle'
 import { ScrollStatement } from '../sections/ScrollStatement'
 import { Button } from '../ui/Button'
@@ -42,7 +42,7 @@ export function YcPage() {
           </a>
           <div className="flex items-center gap-3">
             <LanguageToggle />
-            <Button href={`mailto:${CONTACT_EMAIL}`} className="px-4 py-2">
+            <Button href={ctaHref(t.nav.ctaSubject)} className="px-4 py-2">
               {t.nav.cta}
             </Button>
           </div>
@@ -91,7 +91,7 @@ export function YcPage() {
               </div>
             ))}
           </dl>
-          <Button href={`mailto:${CONTACT_EMAIL}`}>{t.yc.cta}</Button>
+          <Button href={ctaHref(t.nav.ctaSubject)}>{t.nav.cta}</Button>
           <p className="text-cream/65 text-sm">{t.yc.madeIn}</p>
         </section>
 
