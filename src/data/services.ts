@@ -98,8 +98,8 @@ export const services: ServiceRow[] = [
         es: 'Swift y SwiftUI, React y TypeScript, Node y Firebase, Rust.',
       },
       {
-        en: 'OCR at the register for 70+ supermarkets at Softtek; +37% payment completion at Moneypool.',
-        es: 'OCR en caja para más de 70 supermercados en Softtek; +37% de pagos completados en Moneypool.',
+        en: 'I take products from the first line of code to the people using them: an app more than 8,000 people used, another on the App Store, a library on npm.',
+        es: 'Llevo productos de la primera línea de código hasta la gente que los usa: una app que usaron más de 8,000 personas, otra en la App Store, una librería en npm.',
       },
       {
         en: 'Accessibility and performance treated as features, not polish.',
@@ -134,8 +134,8 @@ export const services: ServiceRow[] = [
         es: 'De FIRST Robotics y los hackathones del campus a los run clubs y las clases en azoteas que organizamos con Kodda.',
       },
       {
-        en: 'PMI-PMP training in 2025; Scrum Master and Lean Six Sigma before that. Rust and WidgetKit this year, by shipping with them.',
-        es: 'Formación PMI-PMP en 2025; Scrum Master y Lean Six Sigma antes. Rust y WidgetKit este año, publicando con ellos.',
+        en: 'This year I learned Rust and WidgetKit the way I learn best: by shipping something real with them.',
+        es: 'Este año aprendí Rust y WidgetKit como mejor aprendo: publicando algo real con ellos.',
       },
     ],
     images: [

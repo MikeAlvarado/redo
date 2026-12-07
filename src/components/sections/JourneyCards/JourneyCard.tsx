@@ -58,7 +58,7 @@ export function JourneyCard({
     >
       <GrainOverlay />
       <div className={TONE_MUTED[card.tone]}>{ICONS[card.icon]}</div>
-      <h3 className="text-[2rem] leading-[1.1] tracking-tight">
+      <h3 className="text-subhead tracking-tight">
         {l(card.title)
           .split('\n')
           .map((line) => (
@@ -67,14 +67,7 @@ export function JourneyCard({
             </span>
           ))}
       </h3>
-      <div className="flex flex-col gap-4">
-        <p className={cn('text-sm leading-relaxed', TONE_MUTED[card.tone])}>
-          {l(card.body)}
-        </p>
-        <p className={cn('text-xs tracking-[0.12em] uppercase', TONE_MUTED[card.tone])}>
-          {l(card.status)}
-        </p>
-      </div>
+      <p className={cn('text-sm leading-relaxed', TONE_MUTED[card.tone])}>{l(card.body)}</p>
     </article>
   )
 }

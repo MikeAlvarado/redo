@@ -4,7 +4,7 @@ import { easeOutExpo, easeOutSoft } from '../../../lib/easing'
 import { useHeroRecede } from '../../../hooks/useHeroRecede'
 import { useLanguage } from '../../../hooks/useLanguage'
 import { usePrefersReducedMotion } from '../../../hooks/usePrefersReducedMotion'
-import { CONTACT_EMAIL } from '../../../lib/site'
+import { ctaHref } from '../../../lib/site'
 import { Button } from '../../ui/Button'
 import { GrainOverlay } from '../../ui/GrainOverlay'
 import { LiveClock } from '../../ui/LiveClock'
@@ -79,7 +79,7 @@ export function Hero() {
         />
         <GrainOverlay className="opacity-[0.07]" />
         <div className="relative flex flex-1 flex-col items-center justify-center px-6 text-center">
-          <h1 className="font-display text-hero text-blush leading-[1.04] [text-shadow:0_0_30px_rgba(255,224,224,0.35)]">
+          <h1 className="font-display text-hero text-blush [text-shadow:0_0_30px_rgba(255,224,224,0.35)]">
             <RevealWords text={t.hero.line1} startAt={0} />
             <RevealWords text={t.hero.line2} startAt={wordsInLine1} />
           </h1>
@@ -101,7 +101,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 1.3, ease: easeOutSoft }}
           >
-            <Button href={`mailto:${CONTACT_EMAIL}`} className="px-6">
+            <Button href={ctaHref(t.nav.ctaSubject)} className="px-6">
               {t.nav.cta}
             </Button>
           </motion.div>

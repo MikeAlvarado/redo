@@ -91,20 +91,20 @@ const SUMMARIES = {
     es: 'Tus límites de IA de un vistazo, en el notch del Mac y en iPhone, iPad y Apple Watch. En la App Store.',
   },
   koddaStudio: {
-    en: 'The YC-backed product I co-founded and led from CTO to CEO, past 8,000 users.',
-    es: 'El producto respaldado por YC que cofundé y dirigí de CTO a CEO, más de 8,000 usuarios.',
+    en: 'The wellness company I co-founded and took through Y Combinator, from 30 users to more than 8,000.',
+    es: 'La empresa de bienestar que cofundé y llevé por Y Combinator, de 30 usuarios a más de 8,000.',
   },
   apex: {
-    en: 'A browser tool that plots and compares racing lines lap by lap.',
-    es: 'Herramienta web que traza y compara líneas de carrera vuelta por vuelta.',
+    en: 'Draw a track, pick a car, and get the fastest line through it, from real vehicle physics.',
+    es: 'Dibuja una pista, elige un auto y obtén la línea más rápida, con física real de vehículos.',
   },
   tequilaKaos: {
-    en: 'Product and web consulting for a tequila brand, from strategy to launch.',
-    es: 'Consultoría de producto y web para una marca de tequila, de estrategia a lanzamiento.',
+    en: 'Digital strategy and the website for a Mexican tequila liqueur, from brand to launch.',
+    es: 'Estrategia digital y sitio para un licor mexicano de tequila, de la marca al lanzamiento.',
   },
   reactPractice: {
-    en: 'A working lab where I build and publish React patterns in the open.',
-    es: 'Un laboratorio donde construyo y publico patrones de React en abierto.',
+    en: 'React 19 exercises, from Wordle to a small SQL engine, each with its source beside it.',
+    es: 'Ejercicios en React 19, de Wordle a un pequeño motor SQL, cada uno con su código al lado.',
   },
   lightcycleArena: {
     en: 'A Tron-style lightcycle game with a 3D cockpit in three.js and bots that carve the arena.',
@@ -271,7 +271,7 @@ function renderProject(project) {
     '    categories: [',
     ...project.categories.map((category) => `      ${localized(category)},`),
     '    ],',
-    `    year: ${project.year},`,
+    `    year: ${ts(project.year)},`,
     `    role: ${localized(project.role)},`,
     `    cover: ${renderImage(project.cover)},`,
     `    coverAlt: ${localized(project.coverAlt)},`,
@@ -306,7 +306,8 @@ export interface Project {
   description: LocalizedString
   category: LocalizedString
   categories: LocalizedString[]
-  year: number
+  // A single year, or a span such as "2020 – 2025" for long-running work.
+  year: string
   client?: string
   role: LocalizedString
   cover: ProjectImage
@@ -369,7 +370,7 @@ async function main() {
       description: pick('description'),
       category: CATEGORY_OVERRIDES[key] ?? pick('category'),
       categories,
-      year: Number(entry.year),
+      year: String(entry.year),
       role: pick('role'),
       cover: await convert(
         (COVER_OVERRIDES[key] &&

@@ -34,7 +34,7 @@ export function SectionHeading({
       {...(reveal === true ? revealProps : {})}
       text={text}
       className={cn(
-        'text-section leading-[1.02] [text-shadow:0_0_26px_rgba(234,231,224,0.25)]',
+        'text-section [text-shadow:0_0_26px_rgba(234,231,224,0.25)]',
         headingClassName,
       )}
     />

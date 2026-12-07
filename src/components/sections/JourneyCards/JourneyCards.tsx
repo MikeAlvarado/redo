@@ -26,10 +26,10 @@ export function JourneyCards() {
         data-deck={tier}
         className={cn(
           'relative',
-          row ? 'flex min-h-svh flex-col items-center pt-24' : 'pt-24',
+          row ? 'pt-section flex min-h-svh flex-col items-center' : 'pt-section',
         )}
       >
-        <div data-deck-heading className="mb-14 flex justify-center">
+        <div data-deck-heading className="mb-heading flex justify-center">
           <div>
             <motion.div
               initial={reduced ? false : { opacity: 0, filter: 'blur(10px)', y: 16 }}
@@ -41,8 +41,7 @@ export function JourneyCards() {
                 text={t.journey.heading}
                 brClassName={row ? 'hidden' : undefined}
                 className={cn(
-                  row ? 'text-[2.5rem]' : 'tab:text-[2.5rem] max-w-2xl text-[2.75rem]',
-                  'text-center leading-[1.05] [text-shadow:0_0_26px_rgba(234,231,224,0.25)]',
+                  'text-section max-w-2xl text-center [text-shadow:0_0_26px_rgba(234,231,224,0.25)]',
                 )}
               />
             </motion.div>

@@ -25,14 +25,36 @@
   --spacing-inset: 36px;
   --spacing-inset-sm: 16px;
 
+  /* Vertical rhythm: every section opens and closes on the same space, and
+     every section title sits the same distance above its content. Fluid
+     between a 393px phone and a 1440px desktop. */
+  --spacing-section: clamp(5rem, 3.5rem + 4.5vw, 8rem);
+  --spacing-section-tight: clamp(3rem, 2rem + 2.5vw, 4rem);
+  --spacing-heading: clamp(2.5rem, 2rem + 1.5vw, 3.5rem);
+
   --breakpoint-tab: 50.625rem;
   --breakpoint-nav: 56.25rem;
   --breakpoint-deck: 90rem;
 
-  --text-statement: clamp(2.25rem, 1rem + 4.2vw, 4.2rem);
-  --text-section: clamp(2.75rem, 1.6rem + 3.4vw, 4rem);
-  --text-hero: clamp(2.6rem, 1.2rem + 4.6vw, 4.6rem);
-  --text-numeral: clamp(2.75rem, 1.5rem + 4.5vw, 5rem);
+  /* Type scale, five levels, largest first (phone / 1440 desktop):
+       hero      42 / 74   the h1, and the closing line
+       section   34 / 48   every section title (h2)
+       statement 28 / 40   the pinned paragraph, a lead under the titles
+       numeral   32 / 44   stat figures, under the section titles
+       subhead   20 / 25   row, project and stat titles (h3)
+     then Tailwind's own text-lg / base / sm / xs for copy and labels.
+     Every size is rem plus a little vw inside a rem clamp, so browser zoom
+     and the reader's own font size still scale it (WCAG 1.4.4). */
+  --text-hero: clamp(2.625rem, 1.6rem + 3.6vw, 4.625rem);
+  --text-hero--line-height: 1.04;
+  --text-section: clamp(2.125rem, 1.5rem + 1.6vw, 3rem);
+  --text-section--line-height: 1.06;
+  --text-statement: clamp(1.625rem, 1rem + 1.9vw, 2.5rem);
+  --text-statement--line-height: 1.2;
+  --text-numeral: clamp(2rem, 1.25rem + 2vw, 2.75rem);
+  --text-numeral--line-height: 1;
+  --text-subhead: clamp(1.25rem, 1.05rem + 0.55vw, 1.625rem);
+  --text-subhead--line-height: 1.2;
 
   --animate-marquee: marquee 40s linear infinite;
   --animate-grain: grain 0.8s steps(1, end) infinite;
@@ -107,8 +129,20 @@ body {
    iPhone in Chrome. */
 @media (max-width: 50.624rem) {
   :root {
-    --text-statement: clamp(1.5rem, min(1rem + 4.2vw, 4.9svh), 2.6rem);
+    --text-statement: clamp(1.375rem, min(0.875rem + 3.6vw, 4.4svh), 1.75rem);
   }
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p,
+li,
+blockquote {
+  text-wrap: pretty;
 }
 
 html.lenis,

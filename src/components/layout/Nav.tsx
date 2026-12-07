@@ -5,7 +5,7 @@ import { scrollToAnchor } from '../../hooks/useLenis'
 import { useScrolledPast } from '../../hooks/useScrolledPast'
 import { useScrollSpy } from '../../hooks/useScrollSpy'
 import { cn } from '../../lib/cn'
-import { CONTACT_EMAIL, NAV_OFFSET, SECTION_IDS } from '../../lib/site'
+import { ctaHref, NAV_OFFSET, SECTION_IDS } from '../../lib/site'
 import { LanguageToggle } from './LanguageToggle'
 import { MobileMenu } from './MobileMenu'
 import { Button } from '../ui/Button'
@@ -86,7 +86,7 @@ export function Nav() {
           </ul>
           <div className="flex flex-1 items-center justify-end gap-3">
             <LanguageToggle className="nav:flex hidden" />
-            <Button href={`mailto:${CONTACT_EMAIL}`} className="nav:inline-flex hidden px-4 py-2">
+            <Button href={ctaHref(t.nav.ctaSubject)} className="nav:inline-flex hidden px-4 py-2">
               {t.nav.cta}
             </Button>
             <button

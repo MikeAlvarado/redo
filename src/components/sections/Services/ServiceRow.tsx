@@ -24,7 +24,7 @@ export function ServiceRow({ service }: { service: ServiceRowData }) {
         >
           <div className="tab:gap-2 flex flex-col gap-1">
             <span className="tab:text-base text-xs text-white/60">({service.index})</span>
-            <h3 className="text-cream tab:text-3xl nav:text-4xl text-xl tracking-tight">
+            <h3 className="text-subhead text-cream tracking-tight">
               {l(service.title)}
             </h3>
           </div>

@@ -75,7 +75,7 @@ export function ProjectOverlay({ project, onClose }: ProjectOverlayProps) {
               className="flex min-w-0 flex-col gap-2"
             >
               <Eyebrow as="p">{l(project.category)}</Eyebrow>
-              <h2 className="font-display text-cream nav:text-5xl text-4xl leading-[1.05]">
+              <h2 className="font-display text-section text-cream">
                 {l(project.title)}
               </h2>
             </motion.div>
