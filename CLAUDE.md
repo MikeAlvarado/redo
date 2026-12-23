@@ -829,6 +829,53 @@ CTA fixes, rhythm and technical; section order and images stay as they are.
   +Studio's first months. "5 years building Kodda" and "3 communities" left
   (numbers for their own sake; the communities live in the learner row).
 
+### Meanwhile (2026-12-19, branch `meanwhile`)
+
+Mike's iPhone app joined the projects (13 featured). He wants it on
+midflight's left with midflight still centred on load, so it is the last
+entry of `FEATURED` (the carousel loops). Mike wants the copy
+to say it is available (2026-12-19, relayed by the Meanwhile session) while
+1.0.0 is still in App Store review, so the only link is the product site;
+when it is released the App Store URL goes in P's `link`, as in AIMeter.
+The website shot (`meanwhile-hero`) is left out because it reads "Coming
+soon to the App Store".
+
+2026-12-20: Mike said the first pictures and text had nothing to do with
+what the app does. They showed 2.0.0 (a sun counting days in a row, a sky,
+a landscape), which is not out. Replaced with real 1.0.0 captures (focus,
+limit, ask, today, history) and copy about what 1.0.0 does. Do not mention
+streaks, days in a row, a sky, a landscape, points or rankings until 2.0.0
+ships; the Meanwhile session will send new pictures then. App names in the
+pictures (Blorvi, Plumvia...) are invented on purpose: keep them.
+
+2026-12-21: 1.0.0 is on the App Store. P's `link` holds the store URL with
+no country (`apps.apple.com/app/...`), so Apple sends each visitor to their
+own store; the product site stays in `website`. `ProjectLinks` labels any
+`apps.apple.com` link "App Store" instead of "Visit live site" (AIMeter too).
+2.0.0 is in review: leave it out of the copy until it ships.
+
+2026-12-23: 2.0.0 is on the App Store, so the two limits above are over:
+days in a row, the sun, the sky and strict mode are in the pictures and the
+copy now (7 images: focus, days, limit, ask, today, strict, history). Still
+out: points, rankings, real app names and widgets. The pictures are the
+English set in both languages; a Spanish set exists (without `ask`) in
+`meanwhile/build/portfolio/2.0.0/es/`.
+
+### Statement held by CSS sticky (2026-12-19, branch `meanwhile`)
+
+From Mike's iPhone recording (Chrome): the statement scrolled about 120px
+past its stop, then snapped back down when the pin caught. iOS had measured
+the page at one height and settled its toolbars at another; GSAP ignores
+height changes under 25% (and `ignoreMobileResize` asks it to), so the pin's
+start and its frozen height were stale.
+
+- The statement is a `sticky top-0` stage in a taller track (a spacer of
+  120svh, 180svh from `md`); no JS pin below the deck's `row` tier.
+- `useWordReveal` and the stack tier of `useCardFan` read live rects
+  (`stageProgress`, `stackApproach`); ScrollTrigger only says when to look.
+- `e2e/phone.spec.ts` shrinks the viewport 852 to 730 after load and fails
+  if the statement ever moves down while the page scrolls down.
+
 ### Deck back is a photograph (2026-10-31, main)
 
 The joined back of the three deck cards is now `public/art/deck-back.webp`

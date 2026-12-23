@@ -51,6 +51,7 @@ export const en = {
     openProject: 'Open project details',
     back: 'Back to projects',
     visit: 'Visit live site',
+    appStore: 'App Store',
     site: 'Product site',
     repo: 'View repository',
     caseStudy: 'Read case study',

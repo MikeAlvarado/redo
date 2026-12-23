@@ -51,6 +51,7 @@ export interface Dictionary {
     openProject: string
     back: string
     visit: string
+    appStore: string
     site: string
     repo: string
     caseStudy: string

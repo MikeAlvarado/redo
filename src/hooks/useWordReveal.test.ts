@@ -6,6 +6,7 @@ import { scrollTriggers } from '../test/fakes/gsap'
 import {
   DORMANT_OPACITY,
   useWordReveal,
+  stageProgress,
   wordOpacity,
   wordProgress,
 } from './useWordReveal'
@@ -24,11 +25,22 @@ function buildContainer(wordCount: number) {
   return container
 }
 
+// A 2000px track holding a 1000px stage: 1000px of travel.
+const TRACK = 2000
+const STAGE = 1000
+
 function renderReveal(container: HTMLElement) {
+  const stage = document.createElement('div')
+  Object.defineProperty(stage, 'offsetHeight', { value: STAGE })
   return renderHook(() => {
-    const ref = useRef<HTMLElement | null>(container)
-    useWordReveal(ref)
+    const track = useRef<HTMLElement | null>(container)
+    const stageRef = useRef<HTMLElement | null>(stage)
+    useWordReveal(track, stageRef)
   })
+}
+
+function scrollTrackTo(container: HTMLElement, top: number) {
+  container.getBoundingClientRect = () => new DOMRect(0, top, 393, TRACK)
 }
 
 describe('wordProgress math', () => {
@@ -70,16 +82,30 @@ describe('wordProgress math', () => {
   })
 })
 
+describe('stageProgress', () => {
+  it('runs from the track reaching the top to the stage using it up', () => {
+    expect(stageProgress(300, TRACK, STAGE)).toBe(0)
+    expect(stageProgress(0, TRACK, STAGE)).toBeCloseTo(0)
+    expect(stageProgress(-500, TRACK, STAGE)).toBe(0.5)
+    expect(stageProgress(-1500, TRACK, STAGE)).toBe(1)
+  })
+
+  it('stays at 0 when there is nothing to travel', () => {
+    expect(stageProgress(-100, STAGE, STAGE)).toBe(0)
+  })
+})
+
 describe('useWordReveal', () => {
-  it('pins the container and drives per-word opacity from scroll progress', () => {
+  it('never pins from JS and drives per-word opacity from scroll progress', () => {
     const container = buildContainer(10)
     renderReveal(container)
 
     expect(scrollTriggers).toHaveLength(1)
-    expect(scrollTriggers[0]?.vars.pin).toBe(true)
-    expect(scrollTriggers[0]?.vars.scrub).toBe(true)
+    expect(scrollTriggers[0]?.vars.pin).toBeUndefined()
 
-    scrollTriggers[0]?.setProgress(0.5)
+    // ScrollTrigger's own progress is deliberately wrong: only the live rect counts.
+    scrollTrackTo(container, -500)
+    scrollTriggers[0]?.setProgress(0.1)
     const opacities = Array.from(
       container.querySelectorAll<HTMLElement>('[data-word]'),
     ).map((span) => Number(span.style.opacity))
