@@ -118,6 +118,15 @@ function stickyTop(card: HTMLElement): number {
   return Number.isFinite(top) ? top : 263
 }
 
+// 0 with the slot's top at 85% of the viewport, 1 at the card's sticky stop.
+// Live rects, not ScrollTrigger's measured range (see stageProgress in
+// useWordReveal).
+export function stackApproach(slotTop: number, viewport: number, stop: number) {
+  const from = viewport * 0.85
+  if (from <= stop) return slotTop <= stop ? 1 : 0
+  return gsap.utils.clamp(0, 1, (from - slotTop) / (from - stop))
+}
+
 export function useCardFan<T extends HTMLElement>(
   container: RefObject<T | null>,
   tier: DeckTier,
@@ -143,18 +152,23 @@ export function useCardFan<T extends HTMLElement>(
             gsap.set(card, { rotation: settled.rotation, opacity: 1 })
             return
           }
-          const apply = (approach: number) => {
+          const slot = card.parentElement ?? card
+          const apply = () => {
+            const approach = stackApproach(
+              slot.getBoundingClientRect().top,
+              window.innerHeight,
+              stickyTop(card),
+            )
             const state = stackCardEntry(approach, index)
             gsap.set(card, { rotation: state.rotation, opacity: state.opacity })
           }
-          const trigger = ScrollTrigger.create({
-            trigger: card.parentElement ?? card,
-            start: 'top 85%',
-            end: () => `top ${stickyTop(card)}px`,
-            scrub: true,
-            onUpdate: (self) => apply(self.progress),
+          ScrollTrigger.create({
+            trigger: slot,
+            start: 'top bottom',
+            end: 'top top',
+            onUpdate: apply,
           })
-          apply(trigger.progress)
+          apply()
         })
         return
       }

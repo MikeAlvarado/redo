@@ -15,6 +15,7 @@ import {
   rowHeadingOpacity,
   STACK_OVER_ROT,
   STACK_SETTLE_ROT,
+  stackApproach,
   stackCardEntry,
   useCardFan,
   type DeckTier,
@@ -156,14 +157,20 @@ describe('rowCardState math (measured: joined backs shrink, gap, flip, fan)', ()
 })
 
 describe('useCardFan', () => {
-  it('stack tier: three unpinned scrub triggers (the reference does not pin this tier)', () => {
+  it('stack tier: three unpinned triggers (the reference does not pin this tier)', () => {
     renderDeck(buildDeck(3), 'stack')
     expect(scrollTriggers).toHaveLength(3)
     for (const trigger of scrollTriggers) {
       expect(trigger.vars.pin).toBeUndefined()
-      expect(trigger.vars.scrub).toBe(true)
     }
     scrollTriggers[0]?.setProgress(1)
+  })
+
+  it('stack approach runs from 85% of the viewport to the sticky stop', () => {
+    expect(stackApproach(900, 1000, 250)).toBe(0)
+    expect(stackApproach(550, 1000, 250)).toBe(0.5)
+    expect(stackApproach(250, 1000, 250)).toBe(1)
+    expect(stackApproach(-400, 1000, 250)).toBe(1)
   })
 
   it('row tier: one pinned 280% scrubbed timeline', () => {

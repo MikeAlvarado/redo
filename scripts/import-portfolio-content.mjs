@@ -15,6 +15,7 @@ const OUT_ART = join(process.cwd(), 'public', 'projects')
 const LOCALES = ['en', 'es']
 
 // Carousel order. Everything else keeps `featured: false`.
+// The carousel loops and opens on the first entry, so the last one sits on its left.
 const FEATURED = [
   'midflight',
   'aiMeter',
@@ -28,6 +29,7 @@ const FEATURED = [
   'lightcycleArena',
   'reactPractice',
   'tequilaKaos',
+  'meanwhile',
 ]
 
 // `React Practice` ships as `React Lab`; i18nKey, slug and image paths are unchanged.
@@ -58,6 +60,10 @@ const COVER_ALT_OVERRIDES = {
 // Compressions of each project's own description; they add no claim the
 // description does not already make.
 const SUMMARIES = {
+  meanwhile: {
+    en: 'An iPhone app that keeps the apps you choose out of reach while a Focus is on, and lets you open them only a few times the rest of the day.',
+    es: 'Una app para iPhone que deja fuera de tu alcance las apps que elijas mientras un Enfoque está activo, y te deja abrirlas solo unas veces el resto del día.',
+  },
   midflight: {
     en: 'No debrief needed: pick up any task where it was left, for people who direct coding agents.',
     es: 'Sin debrief: retoma cualquier tarea donde se quedó, para quien dirige agentes de código.',

@@ -2,6 +2,7 @@ import { ArrowUpRight } from 'lucide-react'
 import type { Project } from '../../data/projects'
 import { useLanguage } from '../../hooks/useLanguage'
 import { cn } from '../../lib/cn'
+import { isAppStore } from '../../lib/isAppStore'
 
 export function ProjectLinks({
   project,
@@ -15,7 +16,7 @@ export function ProjectLinks({
   const { t } = useLanguage()
   const links = project.links
   const entries = [
-    { href: links?.live, label: t.showcase.visit },
+    { href: links?.live, label: isAppStore(links?.live) ? t.showcase.appStore : t.showcase.visit },
     { href: links?.site, label: t.showcase.site },
     { href: links?.repo, label: t.showcase.repo },
     { href: links?.caseStudy, label: t.showcase.caseStudy },
