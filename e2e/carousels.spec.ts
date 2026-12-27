@@ -18,7 +18,7 @@ test('showcase carousel operates by keyboard alone with visible focus', async ({
   await expect(work.getByRole('heading', { name: 'AIMeter' })).toBeVisible()
 
   await page.keyboard.press('ArrowRight')
-  await expect(work.getByRole('heading', { name: 'preride' })).toBeVisible()
+  await expect(work.getByRole('heading', { name: 'DataMeter' })).toBeVisible()
 
   await page.keyboard.press('ArrowLeft')
   await expect(work.getByRole('heading', { name: 'AIMeter' })).toBeVisible()
@@ -71,7 +71,7 @@ test('the stacked list below tab: opens every card directly', async ({ page }) =
   await page.waitForTimeout(700)
 
   const cards = page.locator('[data-section="work"] button[aria-label^="Open project"]')
-  await expect(cards).toHaveCount(13)
+  await expect(cards).toHaveCount(14)
   await expect(
     page.locator('[data-section="work"] button[aria-label^="Go to project"]'),
   ).toHaveCount(0)

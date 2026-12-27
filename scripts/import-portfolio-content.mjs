@@ -19,6 +19,7 @@ const LOCALES = ['en', 'es']
 const FEATURED = [
   'midflight',
   'aiMeter',
+  'dataMeter',
   'preride',
   'vitrina',
   'contribMirror',
@@ -95,6 +96,10 @@ const SUMMARIES = {
   aiMeter: {
     en: 'Your AI limits at a glance, in the Mac\'s notch and on iPhone, iPad and Apple Watch. On the App Store.',
     es: 'Tus límites de IA de un vistazo, en el notch del Mac y en iPhone, iPad y Apple Watch. En la App Store.',
+  },
+  dataMeter: {
+    en: 'The GB left on your mobile plan, the days until your cutoff and whether they will last, in an iPhone widget.',
+    es: 'Los GB que te quedan en tu plan, los días que faltan para tu corte y si te alcanzan, en un widget del iPhone.',
   },
   koddaStudio: {
     en: 'The wellness company I co-founded and took through Y Combinator, from 30 users to more than 8,000.',
