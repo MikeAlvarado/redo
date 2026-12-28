@@ -91,7 +91,7 @@ export const projects: Project[] = [
     slug: "data-meter",
     title: { en: "DataMeter", es: "DataMeter" },
     summary: { en: "The GB left on your mobile plan, the days until your cutoff and whether they will last, in an iPhone widget.", es: "Los GB que te quedan en tu plan, los días que faltan para tu corte y si te alcanzan, en un widget del iPhone." },
-    description: { en: "An iPhone app whose main product is a widget: the GB left on your mobile plan, the days until your cutoff and whether they will last at your pace. It works on the Home Screen and the Lock Screen, as a bar or a ring. Type in your plan with any carrier and the iPhone estimates what is left, or connect the supported carrier in Mexico and it reads the balance from the official page. Estimated figures always say so. No server, no ads and no analytics: everything stays on the iPhone. Swift 6, SwiftUI and WidgetKit with no third-party code, plus a bilingual website in React. Coming soon to the App Store, in Spanish and English.", es: "Una app para iPhone cuyo producto principal es un widget: los GB que te quedan en tu plan, los días que faltan para tu corte y si te alcanzan a tu ritmo. Funciona en la pantalla de inicio y en la de bloqueo, con barra o con círculo. Escribe tu plan, con cualquier operador, y el iPhone estima lo que te queda, o conecta el operador compatible en México y lee el saldo de su página oficial. Las cifras estimadas siempre lo dicen. Sin servidor, sin anuncios y sin analítica: todo se queda en el iPhone. Swift 6, SwiftUI y WidgetKit sin código de terceros, más un sitio bilingüe en React. Próximamente en la App Store, en español e inglés." },
+    description: { en: "An iPhone app whose main product is a widget: the GB left on your mobile plan, the days until your cutoff and whether they will last at your pace. It works on the Home Screen and the Lock Screen, as a bar or a ring. Type in your plan with any carrier and the iPhone estimates what is left, or connect the supported carrier in Mexico and it reads the balance from the official page. Estimated figures always say so. No server, no ads and no analytics: everything stays on the iPhone. Swift 6, SwiftUI and WidgetKit with no third-party code, plus a bilingual website in React. On the App Store, in Spanish and English.", es: "Una app para iPhone cuyo producto principal es un widget: los GB que te quedan en tu plan, los días que faltan para tu corte y si te alcanzan a tu ritmo. Funciona en la pantalla de inicio y en la de bloqueo, con barra o con círculo. Escribe tu plan, con cualquier operador, y el iPhone estima lo que te queda, o conecta el operador compatible en México y lee el saldo de su página oficial. Las cifras estimadas siempre lo dicen. Sin servidor, sin anuncios y sin analítica: todo se queda en el iPhone. Swift 6, SwiftUI y WidgetKit sin código de terceros, más un sitio bilingüe en React. En la App Store, en español e inglés." },
     category: { en: "iOS App", es: "App iOS" },
     categories: [
       { en: "Swift", es: "Swift" },
@@ -110,7 +110,7 @@ export const projects: Project[] = [
       { src: "/projects/datameter-blue-look.webp", width: 1440, height: 900 },
       { src: "/projects/datameter-site.webp", width: 1440, height: 900 },
     ],
-    links: { site: "https://datameter-mx.web.app" },
+    links: { live: "https://apps.apple.com/app/id6852193510", site: "https://datameter-mx.web.app" },
     featured: true,
   },
   {

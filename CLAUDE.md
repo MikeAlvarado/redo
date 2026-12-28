@@ -832,11 +832,10 @@ CTA fixes, rhythm and technical; section order and images stay as they are.
 ### DataMeter (2026-12-26, branch `datameter`)
 
 Mike's iPhone app and its website, as one project (14 featured), right after
-its sibling AIMeter. 1.0.0 was in App Store review that day, so the copy says
-"Coming soon to the App Store" and the only link is the product site. When it
-is released, `https://apps.apple.com/app/id6852193510` goes in P's `link` and
-the last sentence changes. Do not link the repo (private) or name or show the
-carrier. The pictures are 1440x900 compositions of its English images plus a
+its sibling AIMeter. 1.0.0 was released on 2026-12-28 (branch
+`datameter-app-store`), so the copy says "On the App Store" and it links to the
+store, with no country in the URL, and to the product site. Do not link the
+repo (private) or name or show the carrier. The pictures are 1440x900 compositions of its English images plus a
 capture of the site; the figures in them are sample data. They are blue
 (#0071D1), the product's color: Mike saw the terracotta App Store set live
 and asked for blue the same day. Do not go back to `docs/store/`. Browsers
