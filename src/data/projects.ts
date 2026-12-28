@@ -388,7 +388,7 @@ export const projects: Project[] = [
       { src: "/projects/meanwhile-strict.webp", width: 1440, height: 900 },
       { src: "/projects/meanwhile-history.webp", width: 1440, height: 900 },
     ],
-    links: { live: "https://apps.apple.com/app/meanwhile-focus-blocker/id6848833998", site: "https://mikealvarado.github.io/meanwhile-app/" },
+    links: { live: "https://apps.apple.com/app/meanwhile-focus-blocker/id6848833998", site: "https://meanwhile-mx.web.app/" },
     featured: true,
   },
   {
